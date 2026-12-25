@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1018"><meta http-equiv="Content-Security-Policy" content="default-src 'self';connect-src 'self' https: http://127.0.0.1:* http://localhost:*;script-src 'self' 'sha256-qJWJzMRYpNTbHGVJYl3iLvaKLbtwRphljumGa+ASWtU=';style-src 'self' 'unsafe-inline';img-src 'self' data:;object-src 'none';base-uri 'none'"><style>html[data-theme=dark]{color-scheme:dark;background-color:#0b1018}html[data-theme=light]{color-scheme:light;background-color:#faf9f4}</style><script>// Set the canvas before the full dictionary script loads. The current theme may
+// differ from both the installation-time manifest and the system appearance.
+(()=>{
+ const html=document.documentElement
+ if(navigator.standalone===true||matchMedia('(display-mode: standalone)').matches)
+  html.setAttribute('data-standalone','')
+ let mode
+ try{mode=localStorage.getItem('folio:'+new URL('./',location.href).pathname+':folioAppearance')}catch{}
+ if(mode==='light'||(mode==='system'&&!matchMedia('(prefers-color-scheme: dark)').matches)){
+  html.dataset.theme='light'
+  document.querySelector('meta[name="theme-color"]').content='#faf9f4'
+ }
+})()</script><title>词页 Folio</title><link rel="manifest" href="folio.57c78e2bfd1b581c.webmanifest"><link rel="apple-touch-icon" href="icon-180.1ab5bd5b0d7dd816.png"><link rel="icon" href="icon-180.1ab5bd5b0d7dd816.png"><link rel="stylesheet" href="folio.03f8bffa560a3a4a.css"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="词页"><meta name="referrer" content="no-referrer"></head>
+<body><aside id="rail"></aside><button id="selection" hidden></button><main id="root"><div class="splash"><img width="52" src="icon-180.1ab5bd5b0d7dd816.png" alt=""><h1>词页 <i>Folio</i></h1><p>正在打开词页…</p><a href="./">未能打开？请联网重试</a></div></main><nav id="bar"></nav><div id="toast" role="status"></div><div id="modal"></div><script src="folio.c03418fa206f2141.js"></script></body></html>
